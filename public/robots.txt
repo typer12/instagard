@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /useronline
+Disallow: /api/
+
+Sitemap: https://aighostspy.com/sitemap.xml
